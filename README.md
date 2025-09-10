@@ -13,4 +13,5 @@ The goal is to create a simple three-step pipeline that does the following:
 
 
 ### Success Criteria
-- In the third step of the build, you will see the string:  
+- In the third step of the build, you will see the string: printed in the job logs. 🎉🎉🎉
+
